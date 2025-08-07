@@ -1,0 +1,7 @@
+main
+gui
+examples/webkit 
+*.o
+*.bin
+*.out
+*.exe
